@@ -1,0 +1,1 @@
+Added first Journal Entry, setup personal clone repo
