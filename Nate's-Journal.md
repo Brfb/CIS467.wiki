@@ -9,6 +9,7 @@ Read Syllabus and other relevant information on Slack Channel (0.2 hours)
 Researched Google Home SDK / Google Actions (1 hour)
 
 ### January 10th, 2019
-Researched google actions (1 hour)
+Researched google actions, studied the difference between Actions, Intents, 
+and Fulfillment. (1 hour)
 
 ### Total: 2.3 hours
