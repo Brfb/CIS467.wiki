@@ -15,4 +15,9 @@ and Fulfillment. (1 hour)
 Met with Spectrum and discussed project. (1 hour)
 <hr>
 
-<h1> Total: 3.3 hours </h1>
+### January 15th, 2019
+Set up a practice Azure Database, attempted to get data into it,
+connected to Visual Studios, Downloaded Microsoft SQL Server Management Studio (1.5 hours)
+<hr>
+
+<h1> Total: 4.8 hours </h1>
