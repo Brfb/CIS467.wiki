@@ -15,4 +15,4 @@ and Fulfillment. (1 hour)
 Met with Spectrum and discussed project. (1 hour)
 <hr>
 
-### Total: 3.3 hours
+<h1> Total: 3.3 hours </h1>
