@@ -7,4 +7,6 @@ Prepared a system of questions for Spectrum Health and attended a meeting conver
 ### 1/15/19 (2 hours) 
 Looked for possible data locations that we could use to start a model that could predict the condition of a patient
 
+
+
 ## Total (5 hours)
