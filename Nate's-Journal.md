@@ -1,7 +1,4 @@
-### Nathan Wichman
-
-### Capstone Journal
-
+<h1> Nathan Wichman </h1>
 
 ### January 8th, 2019
 Added ZenHub as a Chrome Extension (0.1 hours) 
