@@ -1,4 +1,5 @@
 <h1> Nathan Wichman </h1>
+<hr>
 
 ###January 8th, 2019
 Added ZenHub as a Chrome Extension (0.1 hours) 
@@ -13,6 +14,6 @@ and Fulfillment. (1 hour)
 
 ### January 14th, 2019
 Met with Spectrum and discussed project. (1 hour)
-<hr size="100">
+<hr size="100" color="black">
 
 ### Total: 3.3 hours
