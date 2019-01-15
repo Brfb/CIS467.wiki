@@ -12,4 +12,7 @@ Researched Google Home SDK / Google Actions (1 hour)
 Researched Google Actions, studied the difference between Actions, Intents, 
 and Fulfillment. (1 hour)
 
-### Total: 2.3 hours
+### January 14th, 2019
+Met with Spectrum and discussed project. (1 hour)
+
+### Total: 3.3 hours
