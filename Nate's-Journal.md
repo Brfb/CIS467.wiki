@@ -18,6 +18,10 @@ Met with Spectrum and discussed project. (1 hour)
 ### January 15th, 2019
 Set up a practice Azure Database, attempted to get data into it,
 connected to Visual Studios, Downloaded Microsoft SQL Server Management Studio (1.5 hours)
+
+Added practice tables and data sets to the database. Ran some queries on my local computer
+on the database in Azure cloud. Created a python script on my local computer that can
+access the practice database in Azure cloud. (2.3 hours)
 <hr>
 
-<h1> Total: 4.8 hours </h1>
+<h1> Total: 7.1 hours </h1>
