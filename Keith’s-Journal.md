@@ -5,3 +5,7 @@ Added first Journal Entry, setup personal clone repo
 ## 1/15/2019 (2 hours)
 
 Played around with Actions on Google, getting familiar with hooking up projects
+
+## 1/17/2019 (1 hour)
+
+Worked on the Prospectus
