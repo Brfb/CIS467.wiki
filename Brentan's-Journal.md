@@ -7,6 +7,10 @@ Prepared a system of questions for Spectrum Health and attended a meeting conver
 ### 1/15/19 (2 hours) 
 Looked for possible data locations that we could use to start a model that could predict the condition of a patient
 
+### 1/16/19 (2 hours)
+Found data sets and am exploring them to find value relating conditions and what the hospital did.
 
+### 1/17/19 (.5 hours)
+Became reacquainted with github and how to use it regarding branching and other.
 
-## Total (5 hours)
+## Total (7.5 hours)
