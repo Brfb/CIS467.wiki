@@ -12,7 +12,8 @@ Found data sets and am exploring them to find value relating conditions and what
 
 ### 1/17/19 (3.5 hours)
 Became reacquainted with github and how to use it regarding branching and other. Also explored found datasets and worked on the Prospectus.
-###1/18/19 (1 hours)
+
+### 1/18/19 (1 hours)
 Worked on cleaning up and formatting the Prospectus to make sure it will get an A.
 
 ## Total (11.5 hours)
