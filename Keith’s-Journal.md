@@ -9,3 +9,7 @@ Played around with Actions on Google, getting familiar with hooking up projects
 ## 1/17/2019 (1 hour)
 
 Worked on the Prospectus
+
+## 1/18/2019 (1 hour)
+
+Played around with Azure, setting up a dummy database
