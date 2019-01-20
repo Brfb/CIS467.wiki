@@ -12,5 +12,5 @@ Worked on the Prospectus
 
 ## 1/18/2019 (1 hour)
 
-Played around with Azure, setting up a dummy database
+Played around with Azure, setting up a dummy database.
 This certifies that I have completed the assigned Git reading/exercises.
