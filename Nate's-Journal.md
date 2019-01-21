@@ -22,6 +22,7 @@ connected to Visual Studios, Downloaded Microsoft SQL Server Management Studio (
 Added practice tables and data sets to the database. Ran some queries on my local computer
 on the database in Azure cloud. Created a python script on my local computer that can
 access the practice database in Azure cloud. (2.3 hours)
+<hr>
 
 ### January 16th, 2019
 Worked on the prospectus with the group at the library (1 hour)
