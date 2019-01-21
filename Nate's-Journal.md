@@ -24,7 +24,7 @@ on the database in Azure cloud. Created a python script on my local computer tha
 access the practice database in Azure cloud. (2.3 hours)
 <hr>
 
-### January 16th, 2019
+### January 17th, 2019
 Worked on the prospectus with the group at the library (1 hour)
 <hr>
 
