@@ -28,5 +28,10 @@ access the practice database in Azure cloud. (2.3 hours)
 Worked on the prospectus with the group at the library (1 hour)
 <hr>
 
+### January 21, 2019
+Figured out how to create a basic python web server running on azure.
+Deployed a hello world web server using this method. Attempted to
+connect to my database from the web server but did not succeed.(2 hours) 
+
 this certifies I have finished the Git reading/assignments 
-<h1> Total: 8.1 hours </h1>
+<h1> Total: 10.1 hours </h1>
