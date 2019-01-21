@@ -28,4 +28,5 @@ access the practice database in Azure cloud. (2.3 hours)
 Worked on the prospectus with the group at the library (1 hour)
 <hr>
 
+this certifies I have finished the Git reading/assignments 
 <h1> Total: 8.1 hours </h1>
