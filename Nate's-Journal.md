@@ -32,6 +32,7 @@ Worked on the prospectus with the group at the library (1 hour)
 Figured out how to create a basic python web server running on azure.
 Deployed a hello world web server using this method. Attempted to
 connect to my database from the web server but did not succeed.(2 hours) 
+<hr>
 
 this certifies I have finished the Git reading/assignments 
 <h1> Total: 10.1 hours </h1>
