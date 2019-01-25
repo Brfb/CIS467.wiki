@@ -34,5 +34,13 @@ Deployed a hello world web server using this method. Attempted to
 connect to my database from the web server but did not succeed.(2 hours) 
 <hr>
 
+### January 25th, 2019
+Reasearched Feasibility Studies, found a good template and began working.
+Reasearched more of the tech stack to add in including Python Flask and
+SQLalchemy for better integration with Dialog Flow and our SQL database.
+Created a diagram of our tech stack and added it to the document. Wrote
+several pages of the document. (2.5 hours)
+<hr>
+
 this certifies I have finished the Git reading/assignments 
-<h1> Total: 10.1 hours </h1>
+<h1> Total: 12.6 hours </h1>
