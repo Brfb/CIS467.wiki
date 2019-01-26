@@ -39,15 +39,17 @@ Reasearched Feasibility Studies, found a good template and began working.
 Reasearched more of the tech stack to add in including Python Flask and
 SQLalchemy for better integration with Dialog Flow and our SQL database.
 Created a diagram of our tech stack and added it to the document. Wrote
-several pages of the document. (2.5 hours)
+several pages of the document. Researched Python Flask-Assistant, a
+framework for connecting to Google Home (Dialog Flow) easily (3 hours)
 <hr>
 
 ### January 26, 2019
 Deployed a SQL server on shared azure account. Added a test table and test entry to it
-from my home computer via Microsoft SQL Server Management. Created a python web server.
-Connected github python repository to Azure python web server. Started trouble shooting
-why the code does not seem to be running properly. (4 hours)
+from my home computer via Microsoft SQL Server Management. Tested and explored accessing 
+and querieng the database remotely. Created a python web server.Connected github python 
+repository to Azure python web server. Started trouble shooting why the code does not 
+seem to be running properly. (4 hours)
 <hr>
 
 this certifies I have finished the Git reading/assignments 
-<h1> Total: 16.6 hours </h1>
+<h1> Total: 17.1 hours </h1>
