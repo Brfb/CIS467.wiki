@@ -48,8 +48,8 @@ Deployed a SQL server on shared azure account. Added a test table and test entry
 from my home computer via Microsoft SQL Server Management. Tested and explored accessing 
 and querieng the database remotely. Created a python web server.Connected github python 
 repository to Azure python web server. Started trouble shooting why the code does not 
-seem to be running properly. (4 hours)
+seem to be running properly. (5 hours)
 <hr>
 
 this certifies I have finished the Git reading/assignments 
-<h1> Total: 17.1 hours </h1>
+<h1> Total: 18.1 hours </h1>
