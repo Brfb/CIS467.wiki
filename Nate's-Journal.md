@@ -42,5 +42,12 @@ Created a diagram of our tech stack and added it to the document. Wrote
 several pages of the document. (2.5 hours)
 <hr>
 
+### January 26, 2019
+Deployed a SQL server on shared azure account. Added a test table and test entry to it
+from my home computer via Microsoft SQL Server Management. Created a python web server.
+Connected github python repository to Azure python web server. Started trouble shooting
+why the code does not seem to be running properly. (4 hours)
+<hr>
+
 this certifies I have finished the Git reading/assignments 
-<h1> Total: 12.6 hours </h1>
+<h1> Total: 16.6 hours </h1>
