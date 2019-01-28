@@ -51,5 +51,24 @@ repository to Azure python web server. Started trouble shooting why the code doe
 seem to be running properly. (5 hours)
 <hr>
 
+### January 26th, 2019
+Worked on the Feasibility study with the group at the library (2.5 hours)
+<hr>
+
+### January 27th, 2019
+Continued and finished Feasibility study and presentation with group via Discord (2 hours)
+<hr>
+
+### January 28th, 2019
+Did some practice Google Action/Dialog flow tutorials
+Created a Google action
+Added the four different symptoms groups as Entities
+Added all the symptoms Spectrum gave us into their corresponding Entities.
+Created a welcome Intent and a Diagnose Intent
+Programmed Intents to notice which symptoms cooralte and provide the correct
+     course of action, ER, UC, MedNow, eVist.
+Added some synonyms to the ER entities (3 hours)
+<hr>
+
 this certifies I have finished the Git reading/assignments 
-<h1> Total: 18.1 hours </h1>
+<h1> Total: 25.6 hours </h1>
