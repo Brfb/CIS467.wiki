@@ -70,5 +70,26 @@ Programmed Intents to notice which symptoms cooralte and provide the correct
 Added some synonyms to the ER entities (3 hours)
 <hr>
 
+### January 29, 2019
+Studied how to make a nodejs web-server on azure because the python one was not 
+going well. (1 hour)
+<hr>
+
+### January 30, 2019
+Followed a tutorial to create a nodejs server on azure from code written in
+Visual Studios on my home computer, worked great.
+Attempted for many hours to figure out how to integrate DialogFlow/Google Actions
+via web hook into that nodejs server but failed. 
+Followed a google actions integration to google firebase with nodejs tutorial,
+succeeded. Next course of action is to try to integrate our project via firebase,
+unfortunately it wont be connected to azure and it wont be with python... (5 hours)
+<hr>
+
+### January 31, 2019
+Connected a Google Firebase JavaScript web-hook to our main Google Actions project.
+Programmed it to accept a list of user spoken symptoms, and return that same 
+list of symptoms to the google home. (2 hours)
+<hr>
+
 this certifies I have finished the Git reading/assignments 
-<h1> Total: 25.6 hours </h1>
+<h1> Total: 33.6 hours </h1>
