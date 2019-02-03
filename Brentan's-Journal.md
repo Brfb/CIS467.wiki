@@ -16,4 +16,16 @@ Became reacquainted with github and how to use it regarding branching and other.
 ### 1/18/19 (1.5 hours)
 Worked on cleaning up and formatting the Prospectus to make sure it will get an A.
 
-## Total (12 hours)
+### 1/24/19 (2 hours)
+Worked on searching for further information that can benefit our search for a good cluster.
+
+### 1/27/19 (2 hours)
+Worked on Feasibility slides and the Feasibility study
+
+### 2/2/19 (5 hours)
+Worked on test clustering, analyzing results as well as conclusions. Searched for new database that could assist in actually making a prediction network.
+
+## 2/3/19 (4 hours)
+Worked on searching for a new database since yesterday was not successful. Unable to find, reedited the clustering from top down to bottom up, also tried Kmeans but with no real success.
+
+## Total (25 hours)
