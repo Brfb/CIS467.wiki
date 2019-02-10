@@ -28,4 +28,17 @@ Worked on test clustering, analyzing results as well as conclusions. Searched fo
 ## 2/3/19 (4 hours)
 Worked on searching for a new database since yesterday was not successful. Unable to find, reedited the clustering from top down to bottom up, also tried Kmeans but with no real success.
 
-## Total (25 hours)
+## 2/5/19 (2 hours)
+Normalized Databases
+
+## 2/6/19 (9 hours)
+Made 4 different forms of clustering and came with a proper prediction model
+
+## 2/9/19 (3 hours)
+
+Reedited and normalized the angled method to get a better accuracy
+
+## 2/10/19 (1 hour)
+Group Meeting
+
+## Total (40 hours)
